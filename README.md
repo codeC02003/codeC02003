@@ -19,7 +19,7 @@
 
 ---
 
-## `01` — About Me
+## `01`  About Me
 
 ```python
 class Engineer:
@@ -46,7 +46,7 @@ My current graduate research focuses on understanding, diagnosing, and optimizin
 
 ---
 
-## `02` — Engineering & Research at a Glance
+## `02`  Engineering & Research at a Glance
 
 <div align="center">
 
@@ -64,7 +64,7 @@ My current graduate research focuses on understanding, diagnosing, and optimizin
 
 ---
 
-## `03` — Featured Projects
+## `03`  Featured Projects
 
 ### Neural Anatomy
 
@@ -211,7 +211,7 @@ Led a three-member research team developing a real-time motion analysis system.
 
 ---
 
-## `04` — Research Lab
+## `04`  Research Lab
 
 ```text
 RESEARCH AREA                      STATUS
@@ -250,7 +250,7 @@ Investigating scientific chart reconstruction, line tracking, visual reasoning, 
 
 ---
 
-## `05` — Technology Arsenal
+## `05`  Technology Arsenal
 
 <div align="center">
 
@@ -281,27 +281,7 @@ Investigating scientific chart reconstruction, line tracking, visual reasoning, 
 
 ---
 
-## `06` — Live GitHub Telemetry
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=codeC02003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&hide_rank=true"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeC02003&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=8"/>
-
-<br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=codeC02003&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codeC02003&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## `07` — Contribution Matrix
+## `06`  Contribution Matrix
 
 <div align="center">
 
