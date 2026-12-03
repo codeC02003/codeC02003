@@ -66,7 +66,7 @@ My current graduate research focuses on understanding, diagnosing, and optimizin
 
 ## `03` — Featured Projects
 
-### 🧠 Neural Anatomy
+### Neural Anatomy
 
 **Automated Neural Network Interpretability**
 
@@ -108,7 +108,7 @@ The framework investigates causal feature importance. Correspondence with the mo
 
 ---
 
-### ⚡ High-Performance Information Retrieval Engine
+### High-Performance Information Retrieval Engine
 
 **Parallel Indexing & Query Optimization**
 
@@ -150,7 +150,7 @@ flowchart LR
 
 ---
 
-### 🔍 FinRAG
+### FinRAG
 
 **Multimodal Financial Document Intelligence**
 
@@ -192,7 +192,7 @@ flowchart TD
 
 ---
 
-### 🦿 IMU Gait Analysis
+### IMU Gait Analysis
 
 **Wearable Sensing & Applied Machine Learning**
 
